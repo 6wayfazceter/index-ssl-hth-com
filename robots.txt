@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://6wayfazceter.github.io/index-ssl-hth-com/sitemap.xml
